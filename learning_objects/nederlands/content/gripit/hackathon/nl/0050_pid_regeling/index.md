@@ -25,7 +25,7 @@ Je hebt de sensorwaarden van de grijper bekeken. Hoe kan de grijper die metingen
 
 <img src="img/feedback.svg" alt="Regellus: de gemeten sensorwaarde y en het doel r vormen de fout e. De regelaar berekent de aansturing u voor de servo; de sensor meet opnieuw." title="Terugkoppeling van sensor naar regelaar"></img>
 
-In de afbeelding is \\(r\\) de gewenste sensorwaarde, \\(y\\) de meting, \\(e\\) de afwijking en \\(u\\) de aansturing. De servo en grijper beïnvloeden de fysieke druk \\(p\\); de sensor zet die om naar meting \\(y\\). In deze grijper berekent de firmware specifiek \\(e = y - r\\): de gemeten ADC-waarde min de doelwaarde. Andere regelaars gebruiken soms de omgekeerde afspraak; ook de richting van de aansturing moet dan aangepast worden.
+In de afbeelding is \\(r\\) de gewenste sensorwaarde, \\(y\\) de meting, \\(e\\) de afwijking en \\(u\\) de aansturing. De servo en grijper beïnvloeden de fysieke druk \\(p\\), de sensor zet die om naar meting \\(y\\). In deze grijper berekent de firmware specifiek \\(e = y - r\\): de gemeten ADC-waarde min de doelwaarde. Andere regelaars gebruiken soms de omgekeerde afspraak, ook de richting van de aansturing moet dan aangepast worden.
 
 De druksensor geeft een ruwe ADC-waarde in **counts**, geen kracht in newton. Bij deze sensor daalt de waarde wanneer de druk toeneemt. Voorbeeld met doel \\(r = 1250\\):
 
@@ -43,7 +43,7 @@ Een PID-regelaar telt drie bijdragen op:
 
 \\[u = K_p \cdot e + K_i \cdot I + K_d \cdot D\\]
 
-De letters \\(K_p\\), \\(K_i\\) en \\(K_d\\) zijn instelbare versterkingen; \\(I\\) en \\(D\\) zijn de opgebouwde fout en de verandering van de fout. De eenheid van elke bijdrage moet samen overeenkomen met die van \\(u\\).
+De letters \\(K_p\\), \\(K_i\\) en \\(K_d\\) zijn instelbare versterkingen. \\(I\\) en \\(D\\) zijn de opgebouwde fout en de verandering van de fout. De eenheid van elke bijdrage moet samen overeenkomen met die van \\(u\\).
 
 <img src="img/pid_termen.svg" alt="Drie grafieken tonen de gesimuleerde fout, de opgetelde fout en de verandering van de fout. Na 0,3 seconde zijn ze respectievelijk 40 counts, 20 countseconden en min 200 counts per seconde." title="Fout, integraal en verandering bij gesimuleerde meetwaarden"></img>
 
@@ -51,11 +51,11 @@ De grafieken tonen gesimuleerde gegevens, geen metingen van een echte grijper. W
 
 De fout van 40 counts is het verschil tussen de gemeten en de gewenste ruwe sensorwaarde. Bij een doel van 1250 counts en een meting van 1290 counts is de fout dus \\(e = 1290 - 1250 = 40\\) counts. Counts zijn stappen van de analoog-digitaalomzetter, geen eenheid van kracht.
 
-De middelste grafiek toont de opgebouwde fout \\(I\\); de onderste toont de verandering \\(D\\) per seconde. Voor de vereenvoudigde integraalberekening gebruiken we per interval van 0,1 s de fout aan het einde van dat interval en beginnen we met een integraal van nul. De eerste verandering wordt berekend bij de tweede meting, omdat er voor de eerste nog geen vorige meting is. De trappen tonen de waarden na elke berekening; ze zijn nog niet vermenigvuldigd met de versterkingen.
+De middelste grafiek toont de opgebouwde fout \\(I\\). De onderste toont de verandering \\(D\\) per seconde. Voor de vereenvoudigde integraalberekening gebruiken we per interval van 0,1 s de fout aan het einde van dat interval en beginnen we met een integraal van nul. De eerste verandering wordt berekend bij de tweede meting, omdat er voor de eerste nog geen vorige meting is. De trappen tonen de waarden na elke berekening; ze zijn nog niet vermenigvuldigd met de versterkingen.
 
 ### P: de huidige fout
 
-**Proportioneel** reageert op de fout van nu: \\(P = K_p \cdot e\\). Bij \\(K_p = 0\{,\}04\\) en \\(e = 40\\) is \\(P = 1\{,\}6\\,\mathrm\{graden/s\}\\). Een grotere fout geeft een grotere correctie. Te veel versterking kan echter overschieten of heen-en-weer bewegen veroorzaken; te weinig kan de reactie traag maken.
+**Proportioneel** reageert op de fout van nu: \\(P = K_p \cdot e\\). Bij \\(K_p = 0\{,\}04\\) en \\(e = 40\\) is \\(P = 1\{,\}6\\,\mathrm\{graden/s\}\\). Een grotere fout geeft een grotere correctie. Te veel versterking kan echter overschieten of heen-en-weer bewegen veroorzaken, te weinig kan de reactie traag maken.
 
 ### I: de fout die zich opstapelt
 
@@ -71,7 +71,7 @@ De drie bijdragen zijn geen voorspelling van de uiteindelijke positie: het effec
 
 ## Hoe reageert een systeem op langere termijn?
 
-De volgende simulaties tonen een **meetwaarde als percentage van de doelwaarde**: 100% betekent dat de meting gelijk is aan het doel. 
+De volgende simulaties tonen een **meetwaarde als percentage van de doelwaarde**: 100% betekent dat de meting gelijk is aan het doel.
 
 <img src="img/pid_demping.svg" alt="Gesimuleerde ondergedempte reactie schommelt voorbij het doel en komt uiteindelijk tot rust; een overgedempte reactie nadert het doel zonder overshoot." title="Onder- en overgedempte reactie"></img>
 

@@ -19,13 +19,13 @@ teacher_exclusive: false
 
 # Basiscommunicatie met BLE
 
-De bibliotheken die je nodig hebt voor de grijper zijn opgenomen in de [Dwengo nRF52-core](https://github.com/dwengovzw/dwengo_nrf52_core). Installeer of update `Dwengo nRF52 Boards` via de Boards Manager tot versie 1.0.1 of nieuwer, zoals beschreven in de vorige stap. Je hoeft de bibliotheken niet apart te installeren.
+Door de laatste versie van `Dwengo nRF52 Boards` te installeren (1.0.1 of nieuwer), krijg je toegang tot alle nodige bibliotheken voor de grijper. Deze zijn ook opgenomen in de [Dwengo nRF52-core](https://github.com/dwengovzw/dwengo_nrf52_core).
 
 ### Wat doen de bibliotheken?
 
 - `DwengoCompatibilityLayer` zorgt dat functies die ook beschikbaar zijn in de [Dwengo-simulator](https://blockly.dwengo.org) gebruikt kunnen worden in de Arduino IDE.
 - `HalberdGripper` implementeert het Airo Gripper Protocol (AGP) over BLE. Je sketch beschrijft de assen en posities en bepaalt hoe de motoren reageren.
-- `HalberdGripperSensor` leest de analoge druksensor en de VL53L4CD-afstandssensor van de vingertopmodule. De sensorbibliotheek is optioneel voor het eerste BLE-voorbeeld.
+- `HalberdGripperSensor` leest de analoge druksensor en de VL53L4CD-afstandssensor van de vingertopmodule.
 
 **Tip:** Onder *File \> Examples \> HalberdGripper* vind je een aantal voorbeelden van hoe je de bibliotheek kan gebruiken. Je kan die al eens verkennen.
 
@@ -64,10 +64,10 @@ void loop() {
 
 </code></pre>
 
-`configureAxis` beschrijft een fictieve as die de Python-driver verwacht. De grenzen en snelheid zijn hier enkel beschrijvende waarden: er wordt geen positie gemeten en niets beweegt. `begin` start BLE en maakt het bord vindbaar onder de naam `my-first-gripper`. Als opstarten mislukt, verschijnt een foutmelding en stopt de sketch in de `while`-lus. `gripper.update()` verwerkt onder meer het knipperen van de led en moet regelmatig worden uitgevoerd.
+`begin` start BLE en maakt het bord vindbaar onder de naam `my-first-gripper`. Als opstarten mislukt, verschijnt een foutmelding en stopt de sketch in de `while`-lus. `configureAxis` beschrijft een fictieve as die de Python-driver verwacht. De grenzen en snelheid zijn hier enkel beschrijvende waarden: er wordt geen positie gemeten en niets beweegt. `gripper.update()` verwerkt onder meer het knipperen van de led en moet regelmatig worden uitgevoerd.
 
-2. Gebruik voor elk team een unieke naam in `gripper.begin(...)`. Pas ook de tekst in de daaropvolgende `Serial.println(...)` aan zodat de melding overeenkomt. Gebruik straks exact dezelfde naam in Python.
-3. Selecteer de Halberd en de juiste poort, compileer en upload de sketch. Open de seriële monitor op 115200 baud. Bij de standaardnaam verschijnt `HalberdGripper advertising as my-first-gripper`; een foutmelding wijst erop dat BLE niet is gestart.
+2. Kies een unieke grijpernaam voor je team en pas deze aan in `gripper.begin(...)`. Pas ook de tekst in de daaropvolgende `Serial.println(...)` aan zodat de melding overeenkomt. Gebruik straks exact dezelfde naam in Python.
+3. Selecteer de Halberd en de juiste poort, compileer en upload de sketch. Open de seriële monitor op 115200 baud. Bij de standaardnaam verschijnt `HalberdGripper advertising as my-first-gripper` en een foutmelding wijst erop dat BLE niet is gestart. Zie je noch een bevestiging, noch een foutmelding? Voeg dan een korte delay toe om te voorkomen dat de monitor nog niet is opgestart als het bericht verstuurd wordt: `while (!Serial) delay(10);`.
 
 ### Test de verbinding met Python
 
@@ -108,7 +108,7 @@ finally:
 
 </code></pre>
 
-Voer `python identify.py` uit in de actieve omgeving. Het `identify`-commando laat de ingebouwde led van de Halberd kort knipperen, zodat je het verbonden bord kunt herkennen. De bibliotheek verzorgt dit knipperen; de sketch hoeft de led niet zelf aan te sturen. `disconnect()` sluit de verbinding.
+Voer `python identify.py` uit in de actieve omgeving. Het `identify`-commando laat de ingebouwde led van de Halberd kort knipperen, zodat je het verbonden bord kunt herkennen. De bibliotheek verzorgt het knipperen zodat de sketch de led niet zelf moet aansturen. `disconnect()` sluit de verbinding.
 
 Lukt de verbinding niet, controleer dan de bordvoeding, Bluetooth, de exacte naam, de seriële melding en of een andere toepassing al verbonden is. Controleer bij een importfout of de virtuele omgeving actief is. Hierna kun je firmware voor een echte parallelle grijper voorbereiden.
 

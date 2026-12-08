@@ -37,7 +37,7 @@ Schakel de voeding uit voordat je iets aansluit. Verbind de sensormodule met de 
 
 <img src="img/halberd_board_top_connector.png" alt="Aansluitingen en pinlabels op het Halberd-bord" title="Aansluitingen op het Halberd-bord"></img>
 
-Controleer de labels, bedrading en voedingsspanning van jouw module en bord. De afstandssensor gebruikt I2C via `Wire`; de druksensor gebruikt de analoge ingang `A0`.
+Controleer de labels, bedrading en voedingsspanning van jouw module en bord. De afstandssensor gebruikt I2C via `Wire`, de druksensor gebruikt de analoge ingang `A0`.
 
 ### Upload de firmware met sensoren
 
@@ -54,7 +54,7 @@ Gebruik dezelfde werkmap en actieve virtuele omgeving als voor `gripper.py`. Ins
 <pre><code class="language-bash">python -m pip install matplotlib
 </code></pre>
 
-Maak in die werkmap een nieuw bestand `sensoren.py` met onderstaande code. De standaardnaam komt overeen met de sensorsketch; vervang `gripper-left-sensors` door jouw `GRIPPER_NAME` als je die wijzigde. Sluit eerst `gripper.py` of een andere BLE-client af.
+Maak in die werkmap een nieuw bestand `sensoren.py` met onderstaande code. De standaardnaam komt overeen met de sensorsketch. Vervang `gripper-left-sensors` door jouw `GRIPPER_NAME` als je die wijzigde. Sluit eerst `gripper.py` of een andere BLE-client af.
 
 <pre><code class="language-python" data-filename="sensoren.py">
 
@@ -113,6 +113,6 @@ Voer `python sensoren.py` uit. Het venster toont de laatst ontvangen afstand en 
 
 ### Wat betekenen de waarden?
 
-De drukwaarde is een spanning, geen gekalibreerde kracht. Een afstandsmeting kan ongeldig zijn. De voorbeeldfirmware kan vóór een eerste geldige afstand `0` rapporteren en daarna de laatst geldige afstand blijven tonen als een meting mislukt; de grafiek bewijst dus niet dat elke waarde actueel of geldig is. Vergelijk met de seriële monitor en gebruik de waarden niet als veiligheidsstop.
+De drukwaarde is een spanning, geen gekalibreerde kracht. Een afstandsmeting kan ongeldig zijn. De voorbeeldfirmware kan vóór een eerste geldige afstand `0` rapporteren en daarna de laatst geldige afstand blijven tonen als een meting mislukt. De grafiek bewijst dus niet dat elke waarde actueel of geldig is. Vergelijk met de seriële monitor en gebruik de waarden niet als veiligheidsstop.
 
 De bibliotheek meldt sensoren alleen wanneer een waarde verandert. Blijft het venster op metingen wachten, verander dan voorzichtig de sensorinvoer en controleer de seriële uitvoer en bedrading. Controleer ook de exacte BLE-naam, Bluetooth en of geen andere client verbonden is. Een verbroken verbinding of ontbrekend sensorkanaal levert een foutmelding op.

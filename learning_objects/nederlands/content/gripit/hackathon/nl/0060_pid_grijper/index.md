@@ -19,11 +19,11 @@ teacher_exclusive: false
 
 # Drukgeregelde grijper met Python
 
-De eerdere sensorfirmware stuurde metingen naar de computer. Dit voorbeeld gebruikt de druksensor ook als **terugkoppeling**: bij een sluitcommando probeert de Halberd een ingestelde sensorwaarde te bereiken en daarna te behouden. De regeling loopt op de Halberd; Python verstuurt enkel commando's via BLE.
+De eerdere sensorfirmware stuurde metingen naar de computer. Dit voorbeeld gebruikt de druksensor ook als **terugkoppeling**: bij een sluitcommando probeert de Halberd een ingestelde sensorwaarde te bereiken en daarna te behouden. De regeling loopt op de Halberd, Python verstuurt enkel commando's via BLE.
 
 ## Eerst veilig voorbereiden
 
-Werk onder begeleiding. Schakel alle voeding uit voordat je bedrading aanpast en controleer de aansluitingen zoals in de vorige sensoractiviteit. Houd vingers, dieren en kwetsbare voorwerpen uit de grijper. Zorg dat je de servovoeding onmiddellijk en onafhankelijk van software kunt uitschakelen; een BLE-commando of verbindingsverlies is geen noodstop.
+Werk onder begeleiding. Schakel alle voeding uit voordat je bedrading aanpast en controleer de aansluitingen zoals in de vorige sensoractiviteit. Houd vingers, dieren en kwetsbare voorwerpen uit de grijper. Zorg dat je de servovoeding onmiddellijk en onafhankelijk van software kunt uitschakelen. Een BLE-commando of verbindingsverlies is geen noodstop.
 
 De voorbeeldwaarden zijn **niet automatisch veilig** voor jouw sensor, servomotoren, mechaniek of voorwerp. Een defecte of losgekoppelde druksensor wordt niet betrouwbaar herkend; de grijper kan dan blijven sluiten tot een grens of de tijdslimiet. De timeout en softwaregrenzen zijn geen bescherming tegen letsel of beschadiging. Laat de sensorrespons, bewegingsrichting, servohoeken, pulsbreedtes en doelwaarde eerst met begeleiding voor jouw opstelling controleren en kalibreren. Gebruik de drukwaarde niet als gekalibreerde kracht.
 
@@ -85,7 +85,7 @@ try:
     pose("open")
 finally:
     gripper.disconnect()
-    
+
 </code></pre>
 
 Start met `python pid_grijper.py`. De eerste Enter geeft een opencommando; de tweede geeft pas een sluitcommando. De derde opent opnieuw. Een leeg of ongeschikt voorwerp kan ervoor zorgen dat de druk niet bereikt wordt: de firmware meldt dan na de timeout een fout. Het programma controleert expliciet `DONE` en `FAILED`, omdat de gewone `.wait()` in deze driver ook bij een mislukt commando kan terugkeren. Controleer bij een fout of time-out de seriële uitvoer; ga niet automatisch verder.

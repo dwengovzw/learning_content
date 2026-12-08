@@ -27,16 +27,16 @@ Open in de Arduino IDE *File \> Examples \> HalberdGripper \> parallel_gripper_s
 
 De firmware stuurt twee servo's aan via `SERVO_1` en `SERVO_2`. Samen bewegen ze één as: de afstand tussen de vingers van de grijper. De sketch definieert twee standen (*poses*), `open` en `closed`. Bij een overeenkomstig BLE-commando stelt een callback een nieuwe doelbreedte in.
 
-De functie `widthToAngle` zet de gewenste afstand tussen de vingers om naar een servohoek. Deze omzetting heet de inverse kinematica van de grijper. In `loop()` beweegt de berekende breedte naar de doelwaarde; `reportPosition()` rapporteert die waarde en `gripper.update()` verzorgt de communicatie.
+De functie `widthToAngle` zet de gewenste afstand tussen de vingers om naar een servohoek. Deze omzetting heet de inverse kinematica van de grijper. In `loop()` beweegt de berekende breedte naar de doelwaarde, `reportPosition()` rapporteert die waarde en `gripper.update()` verzorgt de communicatie.
 
 ### Pas de firmware aan en upload
 
-1. Kies een unieke `GRIPPER_NAME` voor je team. Gebruik in de volgende Python-stap exact dezelfde naam.
+1. Kies een unieke `GRIPPER_NAME` voor je team of gebruik die van de vorige opdracht. Gebruik in de volgende Python-stap exact dezelfde naam.
 2. Pas de servo-aansluitingen, pulsbreedtes, openingsgrenzen in meter, geometrie en hoekberekening aan jouw mechanisme aan. Controleer de labels en bedrading van jouw bord. De standaardwaarden zijn niet voor elke grijper geschikt.
 3. Compileer en upload de firmware naar Halberd. Open de seriële monitor op 115200 baud en controleer de opstartmelding `HalberdGripper advertising as ...` met jouw naam.
 
-**Veilig testen:** schakel de voeding uit bij het aansluiten, controleer GND, 5V en PWM en gebruik een geschikte voeding voor je servo's. Begin zonder voorwerp en met beperkte, gecontroleerde bewegingen; houd vingers uit het mechanisme. Zet bij onverwachte beweging de voeding uit.
+**Veilig testen:** schakel de voeding uit bij het aansluiten, controleer GND, 5V en PWM en gebruik een geschikte voeding voor je servo's. Begin zonder voorwerp en met beperkte, gecontroleerde bewegingen. Houd vingers uit het mechanisme! Zet bij onverwachte beweging de voeding uit.
 
-De voorbeeldsketch rapporteert een berekende doel-/tussenpositie, geen gemeten vingeropening. De opgegeven snelheid en grijpkracht zijn niet automatisch fysiek begrensd. Test en implementeer zo nodig zelf grenzen, stopgedrag en feedback; verbindingsverlies is geen noodstop.
+De voorbeeldsketch rapporteert een berekende doel-/tussenpositie, geen gemeten vingeropening. De opgegeven snelheid en grijpkracht zijn niet automatisch fysiek begrensd. Test en implementeer zo nodig zelf grenzen, stopgedrag en feedback. Verbindingsverlies is geen noodstop.
 
 In de volgende stap verbind je Python met deze firmware en test je de standen `open` en `closed`.
