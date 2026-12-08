@@ -21,127 +21,104 @@ skos_concepts: [
 teacher_exclusive: false
 ---
 
-<div class="dwengo_content fiche">
-	<h1 class="title">De rotatiegrijper</h1>
-	<h2 class="subtitle">Hoe werkt de rotatiegrijper?</h2>
-	<div class="items">
-		<div class="info_item item">
-			<h3 class="info_item_title">De rotatiegrijper</h3>
-			<p class="info_item_content">
-				De rotatiegrijper gebruikt een draaibare arm om een voorwerp vast te nemen. De motor laat de arm draaien: de arm beweegt naar het voorwerp toe om het vast te grijpen en draait terug om het weer los te laten.
-			</p>
-			<img src="img/rotational_gripper_render_Beauty.png" alt="Render van de rotatiegrijper" title="Rotatiegrijper"></img>
-		</div>
-		<div class="info_item item">
-			<h3 class="info_item_title">Onderdelen</h3>
-			<div class="dwengo_content table_container">
-				Hieronder zie je de onderdelen die nodig zijn om één vinger te bouwen. Je kiest zelf of je grijper 2 vingers (180° uit elkaar) of 3 vingers (120° uit elkaar) krijgt. Bouw elke vinger op dezelfde manier (stap 1 en 2); de connectieplaat heb je maar één keer nodig. De schroefdraadinzetstukken zitten al in de geprinte onderdelen. De kleuren op de afbeeldingen zijn dezelfde als die van de geprinte onderdelen in de kit.
-				<table>
-					<tr>
-						<th>Onderdeel</th>
-						<th>Aantal</th>
-						<th>Stap</th>
-						<th>Afbeelding</th>
-					</tr>
-                    <tr><td>Halberd-connectieplaat</td><td>1</td><td>1</td><td><img src="img/connectieplaat.png" alt="Render van Halberd-connectieplaat" width="100"></img></td></tr>
-                    <tr><td>Vingerbasis</td><td>1</td><td>1</td><td><img src="img/vingerbasis.png" alt="Render van vingerbasis" width="100"></img></td></tr>
-                    <tr><td>M3 x 6-inbusbout</td><td>4</td><td>1</td><td><img src="img/m3x6_inbusbout.png" alt="Render van M3 x 6-inbusbout" width="100"></img></td></tr>
-					<tr><td>Rotatiearm lang</td><td>1</td><td>2</td><td><img src="img/rotatiearm_lang.png" alt="Render van rotatiearm lang" width="100"></img></td></tr>
-					<tr><td>Rotatiearm kort en versprongen</td><td>1</td><td>2</td><td><img src="img/rotatiearm_kort_versprongen.png" alt="Render van rotatiearm kort en versprongen" width="100"></img></td></tr>
-					<tr><td>Rotatiearm kort</td><td>1</td><td>2</td><td><img src="img/rotatiearm_kort.png" alt="Render van rotatiearm kort" width="100"></img></td></tr>
-					<tr><td>M3 x 4 x 20-pasbout</td><td>1</td><td>1</td><td><img src="img/m3x4x20_pasbout.png" alt="Render van M3 x 4 x 20-pasbout" width="100"></img></td></tr>
-					<tr><td>M3 x 4 x 20-pasbout</td><td>1</td><td>2</td><td><img src="img/m3x4x20_pasbout.png" alt="Render van M3 x 4 x 20-pasbout" width="100"></img></td></tr>
-					<tr><td>Klein tandwiel</td><td>1</td><td>1</td><td><img src="img/klein_tandwiel.png" alt="Render van klein tandwiel" width="100"></img></td></tr>
-					<tr><td>Groot tandwiel</td><td>1</td><td>1</td><td><img src="img/groot_tandwiel.png" alt="Render van groot tandwiel" width="100"></img></td></tr>
-					<tr><td>Zwaluwstaartverbinding</td><td>1</td><td>2</td><td><img src="img/zwaluwstaartverbinding.png" alt="Render van zwaluwstaartverbinding" width="100"></img></td></tr>
-					<tr><td>M5 x 10-inbusbout</td><td>1</td><td>2</td><td><img src="img/m5x10_inbusbout.png" alt="Render van M5 x 10-inbusbout" width="100"></img></td></tr>
-					<tr><td>MG90s-servo</td><td>1</td><td>1</td><td><img src="img/servo_mg90s.png" alt="Render van MG90s-servo" width="100"></img></td></tr>
-					<tr><td>M2 x 6-inbusbout</td><td>2</td><td>1</td><td><img src="img/m2x6_inbusbout.png" alt="Render van M2 x 6-inbusbout" width="100"></img></td></tr>
-					<tr><td>M3-borgmoer</td><td>1</td><td>1</td><td><img src="img/m3_borgmoer.png" alt="Render van M3-borgmoer" width="100"></img></td></tr>
-					<tr><td>M3-borgmoer</td><td>1</td><td>2</td><td><img src="img/m3_borgmoer.png" alt="Render van M3-borgmoer" width="100"></img></td></tr>
-					<tr><td>M2,5 x 6-inbusbout</td><td>1</td><td>1</td><td><img src="img/m2_5x6_inbusbout.png" alt="Render van M2,5 x 6-inbusbout" width="100"></img></td></tr>
-					<tr><td>Afstandhouder</td><td>1</td><td>1</td><td><img src="img/afstandhouder.png" alt="Render van afstandhouder" width="100"></img></td></tr>
-				</table>
-			</div>
-		</div>
-		<div class="info_item item">
-			<h3 class="info_item_title">Interactieve 3D-bouwinstructie</h3>
-			<p class="info_item_content">
-				Klik stap voor stap door de montage, net zoals in een LEGO-bouwboekje. In elke stap zie je welke onderdelen je nodig hebt en waar ze komen. Je kunt het model draaien, inzoomen en de onderdelen die al gemonteerd zijn in 3D bekijken.
-			</p>
-			<p class="info_item_content"><a href="https://dwengo.org/static/assembly_viewer/#rotational/1" target="_blank" rel="noopener noreferrer">Open de 3D-bouwinstructie</a></p>
-		</div>
-		<div class="info_item item">
-			<h3 class="info_item_title">Ontwerpbestanden</h3>
-			<p class="info_item_content">
-				Download hieronder de nieuwste 3D-printbestanden (Kit v1.1). Print met STL of 3MF; gebruik STEP of SolidWorks als je het ontwerp wilt aanpassen. Alle bestanden samen vind je als zip-bestand in de fiche <em>Bouw je eigen grijper</em>.
-			</p>
-			<ul class="info_item_content">
-				<li>Halberd-connectieplaat: <a href="./final_designs/bayonet_screw_connector_with_set_screw_gripper_connection.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/bayonet_screw_connector_with_set_screw_gripper_connection.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/bayonet_screw_connector_with_set_screw_gripper_connection.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-				<li>Vingerbasis: <a href="./final_designs/base_v5.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/base_v5.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/base_v5.3mf" target="_blank" rel="noopener noreferrer">3MF</a> | <a href="./final_designs/base_v5.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-				<li>Rotatiearm lang: <a href="./final_designs/ridgid_rotational_geared_arm_v2.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/ridgid_rotational_geared_arm_v2.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/ridgid_rotational_geared_arm_v2.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-				<li>Rotatiearm kort: <a href="./final_designs/rotational_geared_arm_blank_for_building2.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/rotational_geared_arm_blank_for_building2.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/rotational_geared_arm_blank_for_building2.3mf" target="_blank" rel="noopener noreferrer">3MF</a> | <a href="./final_designs/rotational_geared_arm_blank_for_building2.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-				<li>Rotatiearm kort en versprongen: <a href="./final_designs/rotational_geared_arm_blank_for_building1.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/rotational_geared_arm_blank_for_building1.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/rotational_geared_arm_blank_for_building1.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-				<li>Klein tandwiel: <a href="./final_designs/servo_drive_gear_m1_z14_d14.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/servo_drive_gear_m1_z14_d14.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/servo_drive_gear_m1_z14_d14.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-				<li>Groot tandwiel: <a href="./final_designs/spur_gear_large_d25_m1_z25.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/spur_gear_large_d25_m1_z25.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/spur_gear_large_d25_m1_z25.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-				<li>Afstandhouder: <a href="./final_designs/spacer_for_large_spur_gear.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/spacer_for_large_spur_gear.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/spacer_for_large_spur_gear.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-				<li>Zwaluwstaartverbinding: <a href="./final_designs/finger-v1-dovetail-connector.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/finger-v1-dovetail-connector.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/finger-v1-dovetail-connector.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-				<li>Flexibele (compliant) rotatiearm (optioneel): <a href="./final_designs/compliant_rotational_geared_arm_v2.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/compliant_rotational_geared_arm_v2.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/compliant_rotational_geared_arm_v2.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-			</ul>
-		</div>
-		<div class="info_item item">
-			<h3 class="info_item_title">Stap 1: Monteer de basis</h3>
-			<p class="info_item_content">
-				Monteer de basis van de rotatiegrijper zoals getoond in de video. Hiervoor heb je de volgende onderdelen nodig:
-			</p>
-			<ul class="info_item_content">
-                <li>De Halberd-connectieplaat</li>
-                <li>De vingerbasis</li>
-                <li>4 M3 x 6-inbusbouten</li>
-				<li>De MG90s-servo</li>
-				<li>2 M2 x 6-inbusbouten</li>
-				<li>1 M2,5 x 6-inbusbout</li>
-				<li>1 M3 x 4 x 20-pasbout</li>
-				<li>1 klein tandwiel</li>
-				<li>1 groot tandwiel</li>
-				<li>1 afstandhouder</li>
-				<li>1 M3-borgmoer</li>
-			</ul>
-			<p class="info_item_content"><a href="https://dwengo.org/static/assembly_viewer/#rotational/1" target="_blank" rel="noopener noreferrer">Bekijk deze stap in de interactieve 3D-bouwinstructie</a></p>
-			<div class="iframe-container iframe-16-9">
-				<iframe width="560" height="315" src="https://www.youtube.com/embed/8SXgMIjR1F8" title="Montage van de basis van de rotatiegrijper" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-			</div>
-		</div>
-		<div class="info_item item">
-			<h3 class="info_item_title">Stap 2: Monteer de grijpvinger</h3>
-			<p class="info_item_content">
-				Bevestig de grijpvinger aan de rotatiegrijper zoals getoond in de video. Hiervoor heb je de volgende onderdelen nodig:
-			</p>
-			<ul class="info_item_content">
-				<li>De lange, korte of versprongen rotatiearm</li>
-				<li>1 M3 x 4 x 20-pasbout</li>
-				<li>1 zwaluwstaartverbinding</li>
-				<li>1 M5 x 10-inbusbout</li>
-				<li>1 M3-borgmoer</li>
-			</ul>
-			<p class="info_item_content"><a href="https://dwengo.org/static/assembly_viewer/#rotational/6" target="_blank" rel="noopener noreferrer">Bekijk deze stap in de interactieve 3D-bouwinstructie</a></p>
-			<div class="iframe-container iframe-16-9">
-				<iframe width="560" height="315" src="https://www.youtube.com/embed/_0uqOt-DPBY" title="Montage van de grijpvinger van de rotatiegrijper" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-			</div>
-		</div>
-		<div class="info_item item">
-			<h3 class="info_item_title">Alternatieve grijpvingers</h3>
-			<p class="info_item_content">
-				Deze alternatieve grijpvingers hebben een andere geometrie en zijn korter. Je kunt ze als basis gebruiken om je eigen grijpvingers te ontwerpen en verder te bouwen.
-			</p>
-			<img src="img/alternative_arm_1.png" alt="Alternatieve, korte grijpvinger voor de rotatiegrijper met een andere geometrie." title="Alternatieve korte grijpvinger"></img>
-			<img src="img/alternative_arm_2.png" alt="Tweede alternatieve, korte grijpvinger voor de rotatiegrijper met een andere geometrie." title="Alternatieve korte grijpvinger"></img>
-		</div>
-		<div class="info_item item">
-			<h3 class="info_item_title">Werking</h3>
-			<p class="info_item_content">
-				Wanneer de motor in de ene richting draait, beweegt de rotatiearm naar de gesloten stand en kan de grijper een voorwerp vastnemen. Draait de motor in de andere richting, dan beweegt de arm terug naar de open stand en laat de grijper het voorwerp los.
-			</p>
-		</div>
-	</div>
-</div>
+# De rotatiegrijper
+
+## Hoe werkt de rotatiegrijper?
+
+### De rotatiegrijper
+
+De rotatiegrijper gebruikt een draaibare arm om een voorwerp vast te nemen. De motor laat de arm draaien: de arm beweegt naar het voorwerp toe om het vast te grijpen en draait terug om het weer los te laten.
+
+![Render van de rotatiegrijper](./img/rotational_gripper_render_Beauty.png "Rotatiegrijper")
+
+### Onderdelen
+
+Hieronder zie je de onderdelen die nodig zijn om één vinger te bouwen. Je kiest zelf of je grijper 2 vingers (180° uit elkaar) of 3 vingers (120° uit elkaar) krijgt. Bouw elke vinger op dezelfde manier (stap 1 en 2); de connectieplaat heb je maar één keer nodig. De schroefdraadinzetstukken zitten al in de geprinte onderdelen. De kleuren op de afbeeldingen zijn dezelfde als die van de geprinte onderdelen in de kit.
+
+| Onderdeel | Aantal | Stap | Afbeelding |
+|---|---:|---:|---|
+| Halberd-connectieplaat | 1 | 1 | ![Render van Halberd-connectieplaat](./img/connectieplaat.png) |
+| Vingerbasis | 1 | 1 | ![Render van vingerbasis](./img/vingerbasis.png) |
+| M3 x 6-inbusbout | 4 | 1 | ![Render van M3 x 6-inbusbout](./img/m3x6_inbusbout.png) |
+| Rotatiearm lang | 1 | 2 | ![Render van rotatiearm lang](./img/rotatiearm_lang.png) |
+| Rotatiearm kort en versprongen | 1 | 2 | ![Render van rotatiearm kort en versprongen](./img/rotatiearm_kort_versprongen.png) |
+| Rotatiearm kort | 1 | 2 | ![Render van rotatiearm kort](./img/rotatiearm_kort.png) |
+| M3 x 4 x 20-pasbout | 1 | 1 | ![Render van M3 x 4 x 20-pasbout](./img/m3x4x20_pasbout.png) |
+| M3 x 4 x 20-pasbout | 1 | 2 | ![Render van M3 x 4 x 20-pasbout](./img/m3x4x20_pasbout.png) |
+| Klein tandwiel | 1 | 1 | ![Render van klein tandwiel](./img/klein_tandwiel.png) |
+| Groot tandwiel | 1 | 1 | ![Render van groot tandwiel](./img/groot_tandwiel.png) |
+| Zwaluwstaartverbinding | 1 | 2 | ![Render van zwaluwstaartverbinding](./img/zwaluwstaartverbinding.png) |
+| M5 x 10-inbusbout | 1 | 2 | ![Render van M5 x 10-inbusbout](./img/m5x10_inbusbout.png) |
+| MG90s-servo | 1 | 1 | ![Render van MG90s-servo](./img/servo_mg90s.png) |
+| M2 x 6-inbusbout | 2 | 1 | ![Render van M2 x 6-inbusbout](./img/m2x6_inbusbout.png) |
+| M3-borgmoer | 1 | 1 | ![Render van M3-borgmoer](./img/m3_borgmoer.png) |
+| M3-borgmoer | 1 | 2 | ![Render van M3-borgmoer](./img/m3_borgmoer.png) |
+| M2,5 x 6-inbusbout | 1 | 1 | ![Render van M2,5 x 6-inbusbout](./img/m2_5x6_inbusbout.png) |
+| Afstandhouder | 1 | 1 | ![Render van afstandhouder](./img/afstandhouder.png) |
+
+### Interactieve 3D-bouwinstructie
+
+Klik stap voor stap door de montage, net zoals in een LEGO-bouwboekje. In elke stap zie je welke onderdelen je nodig hebt en waar ze komen. Je kunt het model draaien, inzoomen en de onderdelen die al gemonteerd zijn in 3D bekijken.
+
+[Open de 3D-bouwinstructie](https://dwengo.org/static/assembly_viewer/#rotational/1)
+
+### Ontwerpbestanden
+
+Download hieronder de nieuwste 3D-printbestanden (Kit v1.1). Print met STL of 3MF; gebruik STEP of SolidWorks als je het ontwerp wilt aanpassen. Alle bestanden samen vind je als zip-bestand in de fiche *Bouw je eigen grijper*.
+
+- Halberd-connectieplaat: [STL](./final_designs/bayonet_screw_connector_with_set_screw_gripper_connection.stl) | [STEP](./final_designs/bayonet_screw_connector_with_set_screw_gripper_connection.STEP) | [SolidWorks](./final_designs/bayonet_screw_connector_with_set_screw_gripper_connection.SLDPRT)
+- Vingerbasis: [STL](./final_designs/base_v5.stl) | [STEP](./final_designs/base_v5.STEP) | [3MF](./final_designs/base_v5.3mf) | [SolidWorks](./final_designs/base_v5.SLDPRT)
+- Rotatiearm lang: [STL](./final_designs/ridgid_rotational_geared_arm_v2.stl) | [STEP](./final_designs/ridgid_rotational_geared_arm_v2.STEP) | [SolidWorks](./final_designs/ridgid_rotational_geared_arm_v2.SLDPRT)
+- Rotatiearm kort: [STL](./final_designs/rotational_geared_arm_blank_for_building2.stl) | [STEP](./final_designs/rotational_geared_arm_blank_for_building2.STEP) | [3MF](./final_designs/rotational_geared_arm_blank_for_building2.3mf) | [SolidWorks](./final_designs/rotational_geared_arm_blank_for_building2.SLDPRT)
+- Rotatiearm kort en versprongen: [STL](./final_designs/rotational_geared_arm_blank_for_building1.stl) | [STEP](./final_designs/rotational_geared_arm_blank_for_building1.STEP) | [SolidWorks](./final_designs/rotational_geared_arm_blank_for_building1.SLDPRT)
+- Klein tandwiel: [STL](./final_designs/servo_drive_gear_m1_z14_d14.stl) | [STEP](./final_designs/servo_drive_gear_m1_z14_d14.STEP) | [SolidWorks](./final_designs/servo_drive_gear_m1_z14_d14.SLDPRT)
+- Groot tandwiel: [STL](./final_designs/spur_gear_large_d25_m1_z25.stl) | [STEP](./final_designs/spur_gear_large_d25_m1_z25.STEP) | [SolidWorks](./final_designs/spur_gear_large_d25_m1_z25.SLDPRT)
+- Afstandhouder: [STL](./final_designs/spacer_for_large_spur_gear.stl) | [STEP](./final_designs/spacer_for_large_spur_gear.STEP) | [SolidWorks](./final_designs/spacer_for_large_spur_gear.SLDPRT)
+- Zwaluwstaartverbinding: [STL](./final_designs/finger-v1-dovetail-connector.stl) | [STEP](./final_designs/finger-v1-dovetail-connector.STEP) | [SolidWorks](./final_designs/finger-v1-dovetail-connector.SLDPRT)
+- Flexibele (compliant) rotatiearm (optioneel): [STL](./final_designs/compliant_rotational_geared_arm_v2.stl) | [STEP](./final_designs/compliant_rotational_geared_arm_v2.STEP) | [SolidWorks](./final_designs/compliant_rotational_geared_arm_v2.SLDPRT)
+
+### Stap 1: Monteer de basis
+
+Monteer de basis van de rotatiegrijper zoals getoond in de video. Hiervoor heb je de volgende onderdelen nodig:
+
+- De Halberd-connectieplaat
+- De vingerbasis
+- 4 M3 x 6-inbusbouten
+- De MG90s-servo
+- 2 M2 x 6-inbusbouten
+- 1 M2,5 x 6-inbusbout
+- 1 M3 x 4 x 20-pasbout
+- 1 klein tandwiel
+- 1 groot tandwiel
+- 1 afstandhouder
+- 1 M3-borgmoer
+
+[Bekijk deze stap in de interactieve 3D-bouwinstructie](https://dwengo.org/static/assembly_viewer/#rotational/1)
+
+[Bekijk de montage van de basis van de rotatiegrijper op YouTube](https://www.youtube.com/watch?v=8SXgMIjR1F8)
+
+### Stap 2: Monteer de grijpvinger
+
+Bevestig de grijpvinger aan de rotatiegrijper zoals getoond in de video. Hiervoor heb je de volgende onderdelen nodig:
+
+- De lange, korte of versprongen rotatiearm
+- 1 M3 x 4 x 20-pasbout
+- 1 zwaluwstaartverbinding
+- 1 M5 x 10-inbusbout
+- 1 M3-borgmoer
+
+[Bekijk deze stap in de interactieve 3D-bouwinstructie](https://dwengo.org/static/assembly_viewer/#rotational/6)
+
+[Bekijk de montage van de grijpvinger van de rotatiegrijper op YouTube](https://www.youtube.com/watch?v=_0uqOt-DPBY)
+
+### Alternatieve grijpvingers
+
+Deze alternatieve grijpvingers hebben een andere geometrie en zijn korter. Je kunt ze als basis gebruiken om je eigen grijpvingers te ontwerpen en verder te bouwen.
+
+![Alternatieve, korte grijpvinger voor de rotatiegrijper met een andere geometrie](./img/alternative_arm_1.png "Alternatieve korte grijpvinger")
+
+![Tweede alternatieve, korte grijpvinger voor de rotatiegrijper met een andere geometrie](./img/alternative_arm_2.png "Alternatieve korte grijpvinger")
+
+### Werking
+
+Wanneer de motor in de ene richting draait, beweegt de rotatiearm naar de gesloten stand en kan de grijper een voorwerp vastnemen. Draait de motor in de andere richting, dan beweegt de arm terug naar de open stand en laat de grijper het voorwerp los.
