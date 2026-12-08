@@ -70,6 +70,7 @@ teacher_exclusive: false
 				Click through the assembly step by step, just like in a LEGO instruction booklet. In each step you can see which parts you need and where they go. You can rotate the model, zoom in and view the parts that are already assembled in 3D.
 			</p>
 			<p class="info_item_content"><a href="https://dwengo.org/static/assembly_viewer/#rotational/1" target="_blank" rel="noopener noreferrer">Open the 3D assembly instructions</a></p>
+			<iframe src="https://dwengo.org/static/assembly_viewer/#rotational/1" title="Interactive 3D assembly instructions" width="100%" height="650" style="border: 1px solid #dee2e6; max-width: 100%;" loading="lazy" allowfullscreen></iframe>
 		</div>
 		<div class="info_item item">
 			<h3 class="info_item_title">Design files</h3>

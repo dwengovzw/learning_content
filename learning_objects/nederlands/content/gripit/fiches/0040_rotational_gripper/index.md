@@ -62,6 +62,8 @@ Klik stap voor stap door de montage, net zoals in een LEGO-bouwboekje. In elke s
 
 [Open de 3D-bouwinstructie](https://dwengo.org/static/assembly_viewer/#rotational/1)
 
+<iframe src="https://dwengo.org/static/assembly_viewer/#rotational/1" title="Interactieve 3D-bouwinstructie" width="100%" height="650" style="border: 1px solid #dee2e6; max-width: 100%;" loading="lazy" allowfullscreen></iframe>
+
 ### Ontwerpbestanden
 
 Download hieronder de nieuwste 3D-printbestanden (Kit v1.1). Print met STL of 3MF; gebruik STEP of SolidWorks als je het ontwerp wilt aanpassen. Alle bestanden samen vind je als zip-bestand in de fiche *Bouw je eigen grijper*.
