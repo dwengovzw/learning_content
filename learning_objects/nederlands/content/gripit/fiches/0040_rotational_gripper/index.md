@@ -29,7 +29,7 @@ teacher_exclusive: false
 
 De rotatiegrijper gebruikt een draaibare arm om een voorwerp vast te nemen. De motor laat de arm draaien: de arm beweegt naar het voorwerp toe om het vast te grijpen en draait terug om het weer los te laten.
 
-![Render van de rotatiegrijper](./img/rotational_gripper_render_Beauty.png "Rotatiegrijper")
+![Render van de rotatiegrijper](img/rotational_gripper_render_Beauty.png "Rotatiegrijper")
 
 ### Onderdelen
 
@@ -37,24 +37,24 @@ Hieronder zie je de onderdelen die nodig zijn om één vinger te bouwen. Je kies
 
 | Onderdeel | Aantal | Stap | Afbeelding |
 |---|---:|---:|---|
-| Halberd-connectieplaat | 1 | 1 | ![Render van Halberd-connectieplaat](./img/connectieplaat.png) |
-| Vingerbasis | 1 | 1 | ![Render van vingerbasis](./img/vingerbasis.png) |
-| M3 x 6-inbusbout | 4 | 1 | ![Render van M3 x 6-inbusbout](./img/m3x6_inbusbout.png) |
-| Rotatiearm lang | 1 | 2 | ![Render van rotatiearm lang](./img/rotatiearm_lang.png) |
-| Rotatiearm kort en versprongen | 1 | 2 | ![Render van rotatiearm kort en versprongen](./img/rotatiearm_kort_versprongen.png) |
-| Rotatiearm kort | 1 | 2 | ![Render van rotatiearm kort](./img/rotatiearm_kort.png) |
-| M3 x 4 x 20-pasbout | 1 | 1 | ![Render van M3 x 4 x 20-pasbout](./img/m3x4x20_pasbout.png) |
-| M3 x 4 x 20-pasbout | 1 | 2 | ![Render van M3 x 4 x 20-pasbout](./img/m3x4x20_pasbout.png) |
-| Klein tandwiel | 1 | 1 | ![Render van klein tandwiel](./img/klein_tandwiel.png) |
-| Groot tandwiel | 1 | 1 | ![Render van groot tandwiel](./img/groot_tandwiel.png) |
-| Zwaluwstaartverbinding | 1 | 2 | ![Render van zwaluwstaartverbinding](./img/zwaluwstaartverbinding.png) |
-| M5 x 10-inbusbout | 1 | 2 | ![Render van M5 x 10-inbusbout](./img/m5x10_inbusbout.png) |
-| MG90s-servo | 1 | 1 | ![Render van MG90s-servo](./img/servo_mg90s.png) |
-| M2 x 6-inbusbout | 2 | 1 | ![Render van M2 x 6-inbusbout](./img/m2x6_inbusbout.png) |
-| M3-borgmoer | 1 | 1 | ![Render van M3-borgmoer](./img/m3_borgmoer.png) |
-| M3-borgmoer | 1 | 2 | ![Render van M3-borgmoer](./img/m3_borgmoer.png) |
-| M2,5 x 6-inbusbout | 1 | 1 | ![Render van M2,5 x 6-inbusbout](./img/m2_5x6_inbusbout.png) |
-| Afstandhouder | 1 | 1 | ![Render van afstandhouder](./img/afstandhouder.png) |
+| Halberd-connectieplaat | 1 | 1 | ![Render van Halberd-connectieplaat](img/connectieplaat.png) |
+| Vingerbasis | 1 | 1 | ![Render van vingerbasis](img/vingerbasis.png) |
+| M3 x 6-inbusbout | 4 | 1 | ![Render van M3 x 6-inbusbout](img/m3x6_inbusbout.png) |
+| Rotatiearm lang | 1 | 2 | ![Render van rotatiearm lang](img/rotatiearm_lang.png) |
+| Rotatiearm kort en versprongen | 1 | 2 | ![Render van rotatiearm kort en versprongen](img/rotatiearm_kort_versprongen.png) |
+| Rotatiearm kort | 1 | 2 | ![Render van rotatiearm kort](img/rotatiearm_kort.png) |
+| M3 x 4 x 20-pasbout | 1 | 1 | ![Render van M3 x 4 x 20-pasbout](img/m3x4x20_pasbout.png) |
+| M3 x 4 x 20-pasbout | 1 | 2 | ![Render van M3 x 4 x 20-pasbout](img/m3x4x20_pasbout.png) |
+| Klein tandwiel | 1 | 1 | ![Render van klein tandwiel](img/klein_tandwiel.png) |
+| Groot tandwiel | 1 | 1 | ![Render van groot tandwiel](img/groot_tandwiel.png) |
+| Zwaluwstaartverbinding | 1 | 2 | ![Render van zwaluwstaartverbinding](img/zwaluwstaartverbinding.png) |
+| M5 x 10-inbusbout | 1 | 2 | ![Render van M5 x 10-inbusbout](img/m5x10_inbusbout.png) |
+| MG90s-servo | 1 | 1 | ![Render van MG90s-servo](img/servo_mg90s.png) |
+| M2 x 6-inbusbout | 2 | 1 | ![Render van M2 x 6-inbusbout](img/m2x6_inbusbout.png) |
+| M3-borgmoer | 1 | 1 | ![Render van M3-borgmoer](img/m3_borgmoer.png) |
+| M3-borgmoer | 1 | 2 | ![Render van M3-borgmoer](img/m3_borgmoer.png) |
+| M2,5 x 6-inbusbout | 1 | 1 | ![Render van M2,5 x 6-inbusbout](img/m2_5x6_inbusbout.png) |
+| Afstandhouder | 1 | 1 | ![Render van afstandhouder](img/afstandhouder.png) |
 
 ### Interactieve 3D-bouwinstructie
 
@@ -115,9 +115,9 @@ Bevestig de grijpvinger aan de rotatiegrijper zoals getoond in de video. Hiervoo
 
 Deze alternatieve grijpvingers hebben een andere geometrie en zijn korter. Je kunt ze als basis gebruiken om je eigen grijpvingers te ontwerpen en verder te bouwen.
 
-![Alternatieve, korte grijpvinger voor de rotatiegrijper met een andere geometrie](./img/alternative_arm_1.png "Alternatieve korte grijpvinger")
+![Alternatieve, korte grijpvinger voor de rotatiegrijper met een andere geometrie](img/alternative_arm_1.png "Alternatieve korte grijpvinger")
 
-![Tweede alternatieve, korte grijpvinger voor de rotatiegrijper met een andere geometrie](./img/alternative_arm_2.png "Alternatieve korte grijpvinger")
+![Tweede alternatieve, korte grijpvinger voor de rotatiegrijper met een andere geometrie](img/alternative_arm_2.png "Alternatieve korte grijpvinger")
 
 ### Werking
 

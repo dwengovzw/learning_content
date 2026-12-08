@@ -29,7 +29,7 @@ teacher_exclusive: false
 
 De parallellogram-grijper gebruikt een eenvoudig parallellogrammechanisme om de draaiende beweging van de motor om te zetten in een beweging van de vingers. Wanneer de motor draait, beweegt de koppeling de vingers naar elkaar toe of van elkaar weg. Door de vorm van het parallellogram blijven de vingers tijdens die beweging evenwijdig, zodat de grijper een voorwerp recht en stevig kan vastnemen.
 
-![Render van de parallellogram-grijper](./img/linkage_gripper3_scaled_for_web.png "Parallellogram-grijper")
+![Render van de parallellogram-grijper](img/linkage_gripper3_scaled_for_web.png "Parallellogram-grijper")
 
 ### Onderdelen
 
@@ -37,22 +37,22 @@ Hieronder zie je de onderdelen die nodig zijn om één vinger te bouwen. Je kies
 
 | Onderdeel | Aantal | Stap | Afbeelding |
 |---|---:|---:|---|
-| Halberd-connectieplaat | 1 | 1 | ![Render van Halberd-connectieplaat](./img/connectieplaat.png) |
-| Vingerbasis | 1 | 1 | ![Render van vingerbasis](./img/vingerbasis.png) |
-| MG90s-servo | 1 | 1 | ![Render van MG90s-servo](./img/servo_mg90s.png) |
-| M3 x 6-inbusbout | 4 | 1 | ![Render van M3 x 6-inbusbout](./img/m3x6_inbusbout.png) |
-| M2 x 6-inbusbout | 2 | 1 | ![Render van M2 x 6-inbusbout](./img/m2x6_inbusbout.png) |
-| M2,5 x 6-inbusbout | 1 | 1 | ![Render van M2,5 x 6-inbusbout](./img/m2_5x6_inbusbout.png) |
-| Tandwiel (d10, Z1, m10) | 1 | 1 | ![Render van tandwiel (d10, Z1, m10)](./img/tandwiel_d10.png) |
-| Stang met tandwiel | 1 | 2 | ![Render van stang met tandwiel](./img/stang_met_tandwiel.png) |
-| Stang zonder tandwiel | 1 | 2 | ![Render van stang zonder tandwiel](./img/stang_zonder_tandwiel.png) |
-| Stang voor de vingerverbinding | 1 | 2 | ![Render van stang voor de vingerverbinding](./img/stang_vingerverbinding.png) |
-| M3-borgmoer | 4 | 2 | ![Render van M3-borgmoer](./img/m3_borgmoer.png) |
-| M3 x 4 x 18-pasbout | 4 | 2 | ![Render van M3 x 4 x 18-pasbout](./img/m3x4x18_pasbout.png) |
-| Vingertop-zwaluwstaartverbinding | 1 | 3 | ![Render van vingertop-zwaluwstaartverbinding](./img/zwaluwstaartverbinding.png) |
-| Vingertop | 1 | 3 | ![Render van vingertop](./img/vingertop.png) |
-| Sensormodule (optioneel) | 1 | 3 | ![Render van sensormodule (optioneel)](./img/sensormodule.png) |
-| M5 x 8-inbusbout | 1 | 3 | ![Render van M5 x 8-inbusbout](./img/m5x8_inbusbout.png) |
+| Halberd-connectieplaat | 1 | 1 | ![Render van Halberd-connectieplaat](img/connectieplaat.png) |
+| Vingerbasis | 1 | 1 | ![Render van vingerbasis](img/vingerbasis.png) |
+| MG90s-servo | 1 | 1 | ![Render van MG90s-servo](img/servo_mg90s.png) |
+| M3 x 6-inbusbout | 4 | 1 | ![Render van M3 x 6-inbusbout](img/m3x6_inbusbout.png) |
+| M2 x 6-inbusbout | 2 | 1 | ![Render van M2 x 6-inbusbout](img/m2x6_inbusbout.png) |
+| M2,5 x 6-inbusbout | 1 | 1 | ![Render van M2,5 x 6-inbusbout](img/m2_5x6_inbusbout.png) |
+| Tandwiel (d10, Z1, m10) | 1 | 1 | ![Render van tandwiel (d10, Z1, m10)](img/tandwiel_d10.png) |
+| Stang met tandwiel | 1 | 2 | ![Render van stang met tandwiel](img/stang_met_tandwiel.png) |
+| Stang zonder tandwiel | 1 | 2 | ![Render van stang zonder tandwiel](img/stang_zonder_tandwiel.png) |
+| Stang voor de vingerverbinding | 1 | 2 | ![Render van stang voor de vingerverbinding](img/stang_vingerverbinding.png) |
+| M3-borgmoer | 4 | 2 | ![Render van M3-borgmoer](img/m3_borgmoer.png) |
+| M3 x 4 x 18-pasbout | 4 | 2 | ![Render van M3 x 4 x 18-pasbout](img/m3x4x18_pasbout.png) |
+| Vingertop-zwaluwstaartverbinding | 1 | 3 | ![Render van vingertop-zwaluwstaartverbinding](img/zwaluwstaartverbinding.png) |
+| Vingertop | 1 | 3 | ![Render van vingertop](img/vingertop.png) |
+| Sensormodule (optioneel) | 1 | 3 | ![Render van sensormodule (optioneel)](img/sensormodule.png) |
+| M5 x 8-inbusbout | 1 | 3 | ![Render van M5 x 8-inbusbout](img/m5x8_inbusbout.png) |
 
 ### Interactieve 3D-bouwinstructie
 
