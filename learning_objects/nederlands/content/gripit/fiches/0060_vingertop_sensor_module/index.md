@@ -34,6 +34,26 @@ teacher_exclusive: false
                         <img src="img/sensor_with_labels.png" alt="Boven- en onderaanzicht van de vingertopsensormodule met de druksensor, afstandssensor en connectorpinnen." title="Onderdelen en connectorpinnen van de vingertopsensormodule"></img>
                         <img src="img/sensor_assembly_exploded_Beauty.png" alt="Explosietekening van de vingertopsensormodule in een vingertopbehuizing." title="Opbouw van de vingertopsensormodule"></img>
                                 </div>
+                                <div class="info_item item">
+                        <h3 class="info_item_title">Nieuwe behuizing met TPU-kapje</h3>
+                        <p class="info_item_content">
+                                Vanaf kit v1.1 zit de sensorprint in een nieuwe behuizing (sensorbehuizing v4). De behuizing print je in PLA (in de kit: bordeauxrood). Over de druksensor klik je een zacht, zwart kapje dat je in TPU print (Polymaker TPU90). Het flexibele kapje beschermt de druksensor en verdeelt de kracht van het voorwerp over het sensoroppervlak. Bovendien zorgt het zachte materiaal voor meer grip.
+                        </p>
+                        <ol class="info_item_content">
+                                <li>Schuif de sensorprint in de PLA-sensorbehuizing.</li>
+                                <li>Klik het TPU-kapje over de druksensor op de behuizing.</li>
+                                <li>Bevestig de sensormodule op de vingertop.</li>
+                        </ol>
+                        <img src="img/sensormodule_explosie.png" alt="Uit elkaar getoonde sensormodule: TPU-kapje, PLA-sensorbehuizing en sensorprint." title="Sensormodule met TPU-kapje (kit v1.1)" width="300"></img>
+                        <p class="info_item_content">
+                                Ontwerpbestanden:
+                        </p>
+                        <ul class="info_item_content">
+                                <li>Sensorbehuizing v4 (PLA): <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STL/sensor_sleeve_v4.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STEP/sensor_sleeve_v4.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/SLDPRT/sensor_sleeve_v4.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
+                                <li>TPU-kapje (TPU): <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STL/sensor_sleeve_v4_tpu_cover.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STEP/sensor_sleeve_v4_tpu_cover.STEP" target="_blank" rel="noopener noreferrer">STEP</a></li>
+                        </ul>
+                        <p class="info_item_content"><a href="https://dwengo.org/assemblyviewer/#linkage/10" target="_blank" rel="noopener noreferrer">Bekijk de montage van de sensormodule in de interactieve 3D-bouwinstructie</a></p>
+                                </div>
                         </div>
                         <div style="display: inline-block; width: calc(50% - 1rem); vertical-align: top; font-size: initial;">
                                 <div class="info_item item">

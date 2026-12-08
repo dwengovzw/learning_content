@@ -57,6 +57,28 @@ teacher_exclusive: false
                 Wil je de bestaande vingers behouden? Experimenteer dan met eigen vingertoppen die je op een bestaande vinger bevestigt. Probeer bijvoorbeeld materialen met meer of minder wrijving, of ontwerp een vingertop met complexe sensoren erin.
             </p>
             <img src="img/sensor_assembly_exploded_Beauty.png" alt="Voorbeeld van een vingertop met een sensormodule in een uit elkaar getoonde montage." title="Voorbeeld van een vingertop met sensormodule"></img>
+            <p class="info_item_content">
+                De nieuwste sensormodule (kit v1.1) heeft een PLA-behuizing met een zacht TPU-kapje dat je over de druksensor klikt. Ook dat kapje kun je zelf aanpassen, bijvoorbeeld met een andere vorm of textuur.
+            </p>
+            <img src="img/sensormodule_explosie.png" alt="Uit elkaar getoonde sensormodule: TPU-kapje, PLA-sensorbehuizing en sensorprint." title="Sensormodule met TPU-kapje (kit v1.1)" width="300"></img>
+        </div>
+        <div class="info_item item">
+            <h3 class="info_item_title">Ontwerpbestanden</h3>
+            <p class="info_item_content">
+                Vertrek van de nieuwste ontwerpbestanden (kit v1.1). Gebruik STEP of SolidWorks om een ontwerp aan te passen en STL of 3MF om te printen. Alle bestanden samen vind je in de <a href="PLACEHOLDER/Kit_v1.1/" target="_blank" rel="noopener noreferrer">volledige kitmap</a>.
+            </p>
+            <ul class="info_item_content">
+                <li>Halberd-connectieplaat: <a href="PLACEHOLDER/Kit_v1.1/01_pols/STL/bayonet_screw_connector_with_set_screw_gripper_connection.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/01_pols/STEP/bayonet_screw_connector_with_set_screw_gripper_connection.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="PLACEHOLDER/Kit_v1.1/01_pols/SLDPRT/bayonet_screw_connector_with_set_screw_gripper_connection.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
+                <li>Zwaluwstaartverbinding: <a href="PLACEHOLDER/Kit_v1.1/02_gedeeld/STL/finger-v1-dovetail-connector.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/02_gedeeld/STEP/finger-v1-dovetail-connector.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="PLACEHOLDER/Kit_v1.1/02_gedeeld/SLDPRT/finger-v1-dovetail-connector.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
+                <li>Basisplaat voor een eigen vinger: <a href="PLACEHOLDER/Kit_v1.1/05_vingers_bouwen/STL/finger_extension_build_connection.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/05_vingers_bouwen/STEP/finger_extension_build_connection.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="PLACEHOLDER/Kit_v1.1/05_vingers_bouwen/3mf/finger_extension_build_connection.3mf" target="_blank" rel="noopener noreferrer">3MF</a> | <a href="PLACEHOLDER/Kit_v1.1/05_vingers_bouwen/SLDPRT/finger_extension_build_connection.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
+                <li>Sensorbehuizing v4 (PLA): <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STL/sensor_sleeve_v4.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STEP/sensor_sleeve_v4.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/SLDPRT/sensor_sleeve_v4.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
+                <li>TPU-kapje voor de sensorbehuizing (TPU): <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STL/sensor_sleeve_v4_tpu_cover.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STEP/sensor_sleeve_v4_tpu_cover.STEP" target="_blank" rel="noopener noreferrer">STEP</a></li>
+                <li>Adapter voor de SO-101-robotarm (optioneel): <a href="PLACEHOLDER/Kit_v1.1/07_optioneel/STL/halberd_SO-101_connector.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/07_optioneel/STEP/halberd_SO-101_connector.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="PLACEHOLDER/Kit_v1.1/07_optioneel/SLDPRT/halberd_SO-101_connector.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
+                <li>Adapterplaat voor de AmazingHand (optioneel): <a href="PLACEHOLDER/Kit_v1.1/07_optioneel/STL/amazing_hand_adapter_plate.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/07_optioneel/STEP/amazing_hand_adapter_plate.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="PLACEHOLDER/Kit_v1.1/07_optioneel/SLDPRT/amazing_hand_adapter_plate.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
+            </ul>
+            <p class="info_item_content">
+                Wil je eerst zien hoe een bestaande grijper in elkaar zit? Bekijk de <a href="https://dwengo.org/assemblyviewer/" target="_blank" rel="noopener noreferrer">interactieve 3D-bouwinstructie</a>.
+            </p>
         </div>
         <div class="info_item item">
             <h3 class="info_item_title">Gebruik de volgende fiches als referentie</h3>
