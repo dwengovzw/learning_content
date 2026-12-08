@@ -49,10 +49,10 @@ teacher_exclusive: false
                                 Design files:
                         </p>
                         <ul class="info_item_content">
-                                <li>Sensor casing v4 (PLA): <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STL/sensor_sleeve_v4.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STEP/sensor_sleeve_v4.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/SLDPRT/sensor_sleeve_v4.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-                                <li>TPU cover (TPU): <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STL/sensor_sleeve_v4_tpu_cover.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STEP/sensor_sleeve_v4_tpu_cover.STEP" target="_blank" rel="noopener noreferrer">STEP</a></li>
+                                <li>Sensor casing v4 (PLA): <a href="./final_designs/sensor_sleeve_v4.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/sensor_sleeve_v4.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/sensor_sleeve_v4.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
+                                <li>TPU cover (TPU): <a href="./final_designs/sensor_sleeve_v4_tpu_cover.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/sensor_sleeve_v4_tpu_cover.STEP" target="_blank" rel="noopener noreferrer">STEP</a></li>
                         </ul>
-                        <p class="info_item_content"><a href="https://dwengo.org/assemblyviewer/#linkage/10" target="_blank" rel="noopener noreferrer">View the assembly of the sensor module in the interactive 3D assembly instructions</a></p>
+                        <p class="info_item_content"><a href="https://dwengo.org/static/assembly_viewer/#linkage/10" target="_blank" rel="noopener noreferrer">View the assembly of the sensor module in the interactive 3D assembly instructions</a></p>
                                 </div>
                         </div>
                         <div style="display: inline-block; width: calc(50% - 1rem); vertical-align: top; font-size: initial;">

@@ -49,10 +49,10 @@ teacher_exclusive: false
                                 Ontwerpbestanden:
                         </p>
                         <ul class="info_item_content">
-                                <li>Sensorbehuizing v4 (PLA): <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STL/sensor_sleeve_v4.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STEP/sensor_sleeve_v4.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/SLDPRT/sensor_sleeve_v4.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
-                                <li>TPU-kapje (TPU): <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STL/sensor_sleeve_v4_tpu_cover.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="PLACEHOLDER/Kit_v1.1/06_vingertopsensor/STEP/sensor_sleeve_v4_tpu_cover.STEP" target="_blank" rel="noopener noreferrer">STEP</a></li>
+                                <li>Sensorbehuizing v4 (PLA): <a href="./final_designs/sensor_sleeve_v4.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/sensor_sleeve_v4.STEP" target="_blank" rel="noopener noreferrer">STEP</a> | <a href="./final_designs/sensor_sleeve_v4.SLDPRT" target="_blank" rel="noopener noreferrer">SolidWorks</a></li>
+                                <li>TPU-kapje (TPU): <a href="./final_designs/sensor_sleeve_v4_tpu_cover.stl" target="_blank" rel="noopener noreferrer">STL</a> | <a href="./final_designs/sensor_sleeve_v4_tpu_cover.STEP" target="_blank" rel="noopener noreferrer">STEP</a></li>
                         </ul>
-                        <p class="info_item_content"><a href="https://dwengo.org/assemblyviewer/#linkage/10" target="_blank" rel="noopener noreferrer">Bekijk de montage van de sensormodule in de interactieve 3D-bouwinstructie</a></p>
+                        <p class="info_item_content"><a href="https://dwengo.org/static/assembly_viewer/#linkage/10" target="_blank" rel="noopener noreferrer">Bekijk de montage van de sensormodule in de interactieve 3D-bouwinstructie</a></p>
                                 </div>
                         </div>
                         <div style="display: inline-block; width: calc(50% - 1rem); vertical-align: top; font-size: initial;">
