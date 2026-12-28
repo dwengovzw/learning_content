@@ -2,7 +2,7 @@
 hruid: sr6_introductie_2
 version: 1
 language: nl
-title: "Evaluatie van minimumdoel 'Impact' in de tweede graad
+title: "Evaluatie van minimumdoel 'Impact' in de tweede graad"
 description: "Evaluatie"
 keywords: ["Sociale Robot"]
 educational_goals: [
