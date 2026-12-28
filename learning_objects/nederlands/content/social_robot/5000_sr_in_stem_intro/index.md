@@ -2,7 +2,7 @@
 hruid: sr5_sr_in_stem_intro
 version: 1
 language: nl
-title: "De sociale robot en STEM"
+title: "De sociale robot en STEM-integratie"
 description: "De sociale robot en STEM"
 keywords: ["Sociale Robot"]
 educational_goals: [
