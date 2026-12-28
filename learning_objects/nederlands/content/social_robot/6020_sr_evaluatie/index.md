@@ -35,3 +35,5 @@ In de tweede graad biedt het `Sociale robot'-project de kans om tegelijk te werk
 
 Om te werken aan dit minimumdoel kan je steunen op het CTI-kader (*Computational Thinking and Impact Framework*) dat bestaat uit vier onderdelen. Zowel het geheel als elk onderdeel apart biedt mogelijkheden om te evalueren, zowel summatief als formatief.<br>
 Bekijk [dit leerpad](https://dwengo.org/learning-path.html?hruid=ct9_impact&language=nl&te=true&source_page=%2Fcomputational_thinking%2F&source_title=%20Computationeel%20denken#ct04_00;nl;3) waarin het CTI-kader uit de doeken gedaan wordt. 
+
+Een manier om dit te doen is door leerlingen het CTI-kader te laten toepassen op hun eigen sociale robot. Een andere manier is om het toe te passen op een reallife sociale robot zoals Paro. De vrt EDUbox robotica p. [49](https://edubox.vrtnws.be/box/index.html?boxname=toekomstgeletterdheid-robotica&pageid=49&lang=nl-BE)-[50](https://edubox.vrtnws.be/box/index.html?boxname=toekomstgeletterdheid-robotica&pageid=50&lang=nl-BE)  kan hierbij een aanzet vormen. 
