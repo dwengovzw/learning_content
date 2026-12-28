@@ -31,6 +31,37 @@ teacher_exclusive: true
 ---
 
 # Evaluatie van een STEM-project
-Dit STEM-project laat verschillende evaluatievormen toe. Er is zowel mogelijkheid tot proces- als productevaluatie. 
-In de loop van het project worden meerdere zaken opgeleverd, bijvoorbeeld een gekozen maatschappelijk probleem, een technische fiche, een computerprogramma, een fysieke robot. Leerlingen zullen brainstormen en keuzes beargumenteren.  
+Dit STEM-project laat verschillende evaluatievormen toe. Er is zowel mogelijkheid tot proces- als productevaluatie. Zowel kennis als vaardigheden kunnen geëvalueerd worden.
+
+In de loop van het project worden meerdere zaken opgeleverd, bijvoorbeeld een gekozen maatschappelijk probleem, een technische fiche, een computerprogramma, een fysieke robot. Leerlingen zullen brainstormen en keuzes beargumenteren. Leerlingen zullen samenwerken in groep. 
+
+In dit STEM-project kan je aan leerdoelen uit verschillende sleutelcompetenties werken.<br>
+Bijvoorbeeld:
+- dit leerdoel uit sleutelcompetentie 15 Ondernemingszin:<br>
+*De leerlingen genereren creatieve ideeën om een probleem op te lossen en bespreken de uitvoerbaarheid ervan aan de hand van criteria.* (eerste en tweede graad)
+
+- dit leerdoel uit sleutelcompetentie 4 Digitale competenties en mediawijsheid:<br>
+*De leerlingen ontwerpen doelgericht een digitaal en niet-digitaal algoritme volgens de principes van computationeel denken en debuggen het.* (eerste graad)
+
+- dit leerdoel uit sleutelcompetentie 6 Competenties inzake wiskunde, exacte wetenschappen en technologie:<br>
+*De leerlingen ontwerpen een oplossing voor een probleem door wetenschappen, technologie of wiskunde geïntegreerd aan te wenden.* (eerste en tweede graad)
+
+- dit leerdoel uit sleutelcompetentie 7 Burgerschapscompetenties:<br>
+*De leerlingen gaan geïnformeerd, beargumenteerd en constructief in dialoog over maatschappelijke thema’s.* (eerste en tweede graad)
+
+- dit leerdoel uit sleutelcompetentie 13 Leercompetenties:<br>
+*De leerlingen gebruiken school- en vaktaal.* (eerste en tweede graad)
+
+- dit leerdoel uit sleutelcompetentie 2 Competenties in het Nederlands:<br>
+*De leerlingen zetten eerder en nieuwverworven woordenschat in ter ondersteuning van hun communicatieve handelingen.* (eerste en tweede graad) 
+
+- dit leerdoel uit sleutelcompetentie 16 Cultureel bewustzijn en culturele expressie:<br>
+*De leerlingen doorlopen een artistiek-creatief proces vanuit verbeelding.* (eerste en tweede graad)
+
+
+
+
+
+
+
 
