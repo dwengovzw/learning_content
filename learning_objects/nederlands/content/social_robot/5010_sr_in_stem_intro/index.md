@@ -39,4 +39,9 @@ In dit STEM-project komen ook minimumdoelen aan bod van andere sleutelcompetenti
 Bij de vaardigheden die belangrijk zijn binnen STEM, horen ook generieke vaardigheden die niet exclusief voorbehouden zijn aan STEM, zoals kunnen *communiceren* en *samenwerken*.
 In dit project gaan leerlingen nadenken over robots in een maatschappelijke context, wat veel kansen biedt om aan te sturen op *kritisch denken*.
 
+Het volgende spindiagram illustreert in welke mate verschillende vaardigheden aan bod kunnen komen in het project:
+
+<img width="572" height="369" alt="STEMprofielSR" src="https://github.com/user-attachments/assets/b125e34a-a51c-4d4f-83e8-9487ec78ae3f" />
+
+
 
