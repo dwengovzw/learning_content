@@ -51,7 +51,7 @@ Bij het programmeren, zullen de leerlingen moeten werken met milliseconden. Hoew
 Aansluitend bij de sonar-sensor, zolas vermeld hierboven bij wetenschappen, kan wiskunde daar aan bod komen via de sinusoïde als overkoepelend wiskundig concept bij een geluidsgolf. <br>
 Wat ook zinvol kan zijn, is leerlingen hun kennis van statistiek te laten gebruiken om een maatschappelijke probleem beter te kunnen kaderen, begrijpen of aan te pakken.  
 
-
+<img width="148" height="375" alt="inkleurmodelSR" src="https://github.com/user-attachments/assets/51ef238d-5dd5-4372-8306-ab2c91e900df" />
 
 
 
