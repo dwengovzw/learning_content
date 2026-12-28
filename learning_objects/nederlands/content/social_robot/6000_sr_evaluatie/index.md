@@ -58,6 +58,9 @@ Bijvoorbeeld:
 - dit leerdoel uit sleutelcompetentie 16 Cultureel bewustzijn en culturele expressie:<br>
 *De leerlingen doorlopen een artistiek-creatief proces vanuit verbeelding.* (eerste en tweede graad)
 
+In de tweede graad kan je via dit project ook werken aan dit minimimdoel van sleutelcompetentie 4: *De leerlingen analyseren de impact van digitale systemen op de maatschappij vanuit principes van computationeel denken*. Tegelijk kan je ook een STEM-minimumdoel van sleutelcompetentie 6 aanpakken: *De leerlingen illustreren/analyseren de wisselwerking tussen wetenschappen, technologie, wiskunde en de maatschappij aan de hand van maatschappelijke uitdagingen.*
+
+
 
 
 
