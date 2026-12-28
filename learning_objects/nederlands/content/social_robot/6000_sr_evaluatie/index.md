@@ -2,8 +2,8 @@
 hruid: sr6_introductie
 version: 1
 language: nl
-title: "Evaluatie"
-description: "Evaluatie"
+title: "Veel mogelijk i.v.m. evaluatie"
+description: "Kennis en vaardigheden, product en proces, sleutelcompetenties"
 keywords: ["Sociale Robot"]
 educational_goals: [
     {source: Source, id: id}, 
