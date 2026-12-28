@@ -35,6 +35,8 @@ teacher_exclusive: true
 
 In het 'Sociale robot'-project komen meerdere STEM-disciplines geïntegreerd aan bod.
 
+<img width="148" height="375" alt="inkleurmodelSR" src="https://github.com/user-attachments/assets/51ef238d-5dd5-4372-8306-ab2c91e900df" />
+
 **Engineering**<br>
 De leerlingen ontwerpen een oplossing voor een probleem, startend met een brainstormsessie gevisualiseerd in een technische fiche, het ontwerp van het robotlichaam met de nodige sensoren en actuatoren, en het ontwerp van de nodige computerprogramma's om de sensoren en actuatoren aan te sturen. Bij het probleemoplossend denken kunnen de principes van computationeel denken een houvast bieden.<br>
 De leerlingen kunnen hierbij voor extra uitdagingen komen te staan door de beperkingen te wijten aan de robotkit of extra voorwaarden die de leerkracht oplegt.  
@@ -50,8 +52,6 @@ Afhankelijk van de keuzes die gemaakt worden, kan er ook biologie en fysica aan 
 Bij het programmeren, zullen de leerlingen moeten werken met milliseconden. Hoewel `milliseconden' niet voorkomen in de minimumdoelen, is dit een opportuniteit om leerlingen *patroonherkenning* te laten toepassen. Ze kennen het prefix 'milli-' immers wel, als in milligram em millimeter. Bij leerlingen van de tweede graad kan de link gelegd worden naar wat ze leren in *logica* in de wiskundeles; explicteer dan het verband tussen *unie, doorsnede en verschil* bij verzamelingenleer en het gebruik van logische operatoren bij programmeren. <br>
 Aansluitend bij de sonar-sensor, zolas vermeld hierboven bij wetenschappen, kan wiskunde daar aan bod komen via de sinusoïde als overkoepelend wiskundig concept bij een geluidsgolf. <br>
 Wat ook zinvol kan zijn, is leerlingen hun kennis van statistiek te laten gebruiken om een maatschappelijke probleem beter te kunnen kaderen, begrijpen of aan te pakken.  
-
-<img width="148" height="375" alt="inkleurmodelSR" src="https://github.com/user-attachments/assets/51ef238d-5dd5-4372-8306-ab2c91e900df" />
 
 
 
