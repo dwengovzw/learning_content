@@ -35,8 +35,8 @@ Dit STEM-project laat verschillende evaluatievormen toe. Er is zowel mogelijkhei
 
 In de loop van het project worden meerdere zaken opgeleverd, bijvoorbeeld een gekozen maatschappelijk probleem, een technische fiche, een computerprogramma, een fysieke robot. Leerlingen zullen brainstormen en keuzes beargumenteren. Leerlingen zullen samenwerken in groep. 
 
-In dit STEM-project kan je aan leerdoelen uit verschillende sleutelcompetenties werken.<br>
-Bijvoorbeeld:
+**In dit STEM-project kan je aan leerdoelen uit verschillende sleutelcompetenties werken.<br>
+Bijvoorbeeld:**
 - dit leerdoel uit sleutelcompetentie 15 Ondernemingszin:<br>
 *De leerlingen genereren creatieve ideeën om een probleem op te lossen en bespreken de uitvoerbaarheid ervan aan de hand van criteria.* (eerste en tweede graad)
 
@@ -58,7 +58,8 @@ Bijvoorbeeld:
 - dit leerdoel uit sleutelcompetentie 16 Cultureel bewustzijn en culturele expressie:<br>
 *De leerlingen doorlopen een artistiek-creatief proces vanuit verbeelding.* (eerste en tweede graad)
 
-In de tweede graad kan je via dit project ook werken aan dit minimimdoel van sleutelcompetentie 4: *De leerlingen analyseren de impact van digitale systemen op de maatschappij vanuit principes van computationeel denken*. Tegelijk kan je ook een STEM-minimumdoel van sleutelcompetentie 6 aanpakken: *De leerlingen illustreren/analyseren de wisselwerking tussen wetenschappen, technologie, wiskunde en de maatschappij aan de hand van maatschappelijke uitdagingen.*
+In de **tweede graad** kan je via dit project ook werken aan dit minimimdoel van sleutelcompetentie 4: *De leerlingen analyseren de impact van digitale systemen op de maatschappij vanuit principes van computationeel denken*.<br>
+Tegelijk kan je ook een STEM-minimumdoel van sleutelcompetentie 6 aanpakken: *De leerlingen illustreren/analyseren de wisselwerking tussen wetenschappen, technologie, wiskunde en de maatschappij aan de hand van maatschappelijke uitdagingen.*
 
 
 
