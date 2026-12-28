@@ -41,5 +41,8 @@ Als leerkracht kan je deze leeractiviteit opsplitsen in verschillende leerlingen
 ## Evalueren van de leeractiviteit 'Ontwerp van een programma om de sociale robot aan te sturen'
 Het is niet altijd eenvoudig om te weten waar je best op let wanneer je de programmercode van leerlingen beoordeelt. Elke discipline heeft zijn specifieke eigenheid en vakoverstijgend lesgeven verwacht dus eigenlijk dat je voldoende kennis hebt over de eigenheid van elke disipline die aan bod komt. In het bijzonder om programmercode te evalueren kan je je laten inspireren door deze [fiche](https://dwengo.org/backend/api/learningObject/getWrapped?hruid=ct09_06&version=3&language=nl) die opgemaakt geweest is op basis van wetenschappelijk onderzoek. Je kan best verder kijken dan of een programma werkt of niet werkt. Creativiteit is bijvoorbeeld een van de aspecten waar je ook rekening mee kan houden.  
 
+## De evaluatierubriek van de 'Sociale robot'-wedstrijd
+Mogelijk vind je ook inspiratie bij hoe de jury van de 'Sociale robot'-wedstrijd de inzendingen beoordeelt. 
+Je kan de evaluatierubriek bekijken in het [wedstrijdreglement](https://dwengo.org/assets/files/wedstrijd_sr/Wedstrijdreglement%202026-2027.pdf).  
 
 
