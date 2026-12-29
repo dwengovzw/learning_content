@@ -48,7 +48,6 @@ Deze criteria zijn opgemaakt voor programmeeropdrachten in de eerste graad binne
 
 ## Infographic Hoe evalueer ik grafische code?
 
-![infographic](https://github.com/dwengovzw/learning_content/assets/48352335/3d33c7d2-9ae6-4cd4-ba07-01532e64c5e7)
-
+<img width="662" height="946" alt="infographic_nl_codeEvalueren" src="https://github.com/user-attachments/assets/614d762d-8762-48c1-b043-942c1f32354a" />
 
 
