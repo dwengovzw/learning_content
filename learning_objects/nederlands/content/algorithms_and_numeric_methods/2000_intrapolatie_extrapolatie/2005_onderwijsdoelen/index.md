@@ -17,7 +17,7 @@ skos_concepts: [
 
 ]
 copyright: "CC BY dwengo"
-target_ages: [14, 15, 16, 17, 18]
+target_ages: [16, 17, 18]
 teacher_exclusive: True
 ---
 *Nog te selecteren*
@@ -31,14 +31,6 @@ Deze zijn de officiële formuleringen zoals gepubliceerd op [onderwijsdoelen.be]
 
 ### Finaliteit doorstroom
 
-##### Digitale competenties
-* 04.01 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitaal te communiceren.
-* 04.02 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitale inhouden te creëren.
-* 04.03 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitale inhouden te beheren.
-* 04.04 De leerlingen respecteren ethische, sociale en legale regels bij het gebruiken van digitale technologie.
-* 04.05 De leerlingen analyseren de impact van digitale systemen op de maatschappij vanuit principes van computationeel denken.
-##### Sociaal-relationele competenties
-* 05.01 De leerlingen gaan respectvol en constructief met anderen in interactie rekening houdend met elkaars grenzen.
 ##### Wiskunde - natuurwetenschappen - technologie - STEM
 * 06.21 De leerlingen beschrijven fenomenen uit de realiteit aan de hand van wiskundige concepten uit de tweede graad.
 * 06.22 De leerlingen lossen vraagstukken en problemen op door te mathematiseren en demathematiseren en door gebruik te maken van heuristieken.
@@ -52,36 +44,8 @@ Deze zijn de officiële formuleringen zoals gepubliceerd op [onderwijsdoelen.be]
 ##### Ondernemingszin
 * 15.02 De leerlingen genereren creatieve ideeën om een probleem op te lossen en bespreken de uitvoerbaarheid ervan aan de hand van criteria.
 
-### Finaliteit arbeidsmarkt
-
-##### Digitale competenties
-* 04.01 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitaal te communiceren.
-* 04.02 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitale inhouden te creëren.
-* 04.03 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitale inhouden te beheren.
-* 04.04 De leerlingen respecteren ethische, sociale en legale regels bij het gebruiken van digitale technologie.
-* 04.05 De leerlingen analyseren de impact van digitale systemen op de maatschappij vanuit principes van computationeel denken.
-##### Sociaal-relationele competenties
-* 05.01 De leerlingen gaan respectvol en constructief met anderen in interactie rekening houdend met elkaars grenzen.
-##### Wiskunde - natuurwetenschappen - technologie - STEM
-* 06.06 De leerlingen lossen vanuit betekenisvolle contexten problemen op door wiskundige concepten en vaardigheden in te zetten.
-* 06.14 De leerlingen ontwerpen een oplossing voor een probleem door wetenschappen, technologie of wiskunde geïntegreerd aan te wenden.
-##### Leercompetenties
-* 13.1 De leerlingen reflecteren cyclisch en vakspecifiek over het eigen leerproces en sturen het op basis daarvan doelgericht bij.
-* 13.3 De leerlingen gebruiken school- en vaktaal.
-* 13.4 De leerlingen zoeken doelgericht informatie in diverse bronnen en verwerken die op een kritische en systematische manier.
-##### Ondernemingszin
-* 15.02 De leerlingen genereren creatieve ideeën om een probleem op te lossen en bespreken de uitvoerbaarheid ervan aan de hand van criteria.
-
 ### Dubbele finaliteit
 
-##### Digitale competenties
-* 04.01 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitaal te communiceren.
-* 04.02 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitale inhouden te creëren.
-* 04.03 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitale inhouden te beheren.
-* 04.04 De leerlingen respecteren ethische, sociale en legale regels bij het gebruiken van digitale technologie.
-* 04.05 De leerlingen analyseren de impact van digitale systemen op de maatschappij vanuit principes van computationeel denken.
-##### Sociaal-relationele competenties
-* 05.01 De leerlingen gaan respectvol en constructief met anderen in interactie rekening houdend met elkaars grenzen.
 ##### Wiskunde - natuurwetenschappen - technologie - STEM
 * 06.17 De leerlingen beschrijven fenomenen uit de realiteit aan de hand van wiskundige concepten uit de tweede graad.
 * 06.18 De leerlingen lossen vraagstukken en problemen op door te mathematiseren en demathematiseren en door gebruik te maken van heuristieken.
@@ -114,11 +78,6 @@ Deze zijn de officiële formuleringen zoals gepubliceerd op [onderwijsdoelen.be]
 
 ### Finaliteit doorstroom
 
-##### Digitale competenties
-* 04.01 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitale inhouden te creëren.
-* 04.02 De leerlingen respecteren ethische, sociale en legale regels bij het gebruiken van digitale technologie.
-##### Sociaal-relationele competenties
-* 05.01 De leerlingen gaan respectvol en constructief met anderen in interactie rekening houdend met elkaars grenzen.
 ##### Wiskunde - natuurwetenschappen - technologie - STEM
 * 06.11 De leerlingen lossen vergelijkingen grafisch op met behulp van ICT.
 * 06.19 De leerlingen beschrijven fenomenen uit de realiteit aan de hand van wiskundige concepten uit de derde graad.
@@ -133,31 +92,11 @@ Deze zijn de officiële formuleringen zoals gepubliceerd op [onderwijsdoelen.be]
 ##### Ondernemingszin
 * 15.02 De leerlingen genereren creatieve ideeën om een probleem op te lossen en bespreken de uitvoerbaarheid ervan aan de hand van criteria.
 
-### Finaliteit arbeidsmarkt
-
-##### Digitale competenties
-* 04.01 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitale inhouden te creëren.
-* 04.02 De leerlingen respecteren ethische, sociale en legale regels bij het gebruiken van digitale technologie.
-##### Sociaal-relationele competenties
-* 05.01 De leerlingen gaan respectvol en constructief met anderen in interactie rekening houdend met elkaars grenzen.
-##### Wiskunde - natuurwetenschappen - technologie - STEM
-* 06.01 De leerlingen voeren met functioneel gebruik van ICT eenvoudige berekeningen uit met gehele getallen, decimale getallen, breuken, procenten en verhoudingen in betekenisvolle context.
-* 06.06 De leerlingen lossen vanuit betekenisvolle contexten problemen op door wiskundige concepten en vaardigheden in te zetten.
-* 06.12 De leerlingen ontwerpen een oplossing voor een probleem door wetenschappen, technologie of wiskunde geïntegreerd aan te wenden.
-##### Leercompetenties
-* 13.1 De leerlingen reflecteren cyclisch, vakspecifiek en vakoverschrijdend over het eigen leerproces en sturen het op basis daarvan doelgericht bij.
-* 13.3 De leerlingen gebruiken school- en vaktaal.
-* 13.4 De leerlingen zoeken doelgericht informatie in diverse bronnen en verwerken die op een kritische en systematische manier.
-##### Ondernemingszin
-* 15.02 De leerlingen genereren creatieve ideeën om een probleem op te lossen en bespreken de uitvoerbaarheid ervan aan de hand van criteria.
-
+##### (Pakket uit) Algoritmen en programmeren
+* 07.01.01/07.02.01 De leerlingen programmeren zelf ontworpen oplossingen voor concrete problemen.
+  
 ### Dubbele finaliteit
 
-##### Digitale competenties
-* 04.01 De leerlingen gebruiken doelgericht courante functionaliteiten van vergelijkbare toepassingen om digitale inhouden te creëren.
-* 04.02 De leerlingen respecteren ethische, sociale en legale regels bij het gebruiken van digitale technologie.
-##### Sociaal-relationele competenties
-* 05.01 De leerlingen gaan respectvol en constructief met anderen in interactie rekening houdend met elkaars grenzen.
 ##### Wiskunde - natuurwetenschappen - technologie - STEM
 * 06.11 De leerlingen beschrijven fenomenen uit de realiteit aan de hand van wiskundige concepten uit de derde graad.
 * 06.12 De leerlingen lossen vraagstukken en problemen op door te mathematiseren en demathematiseren en door gebruik te maken van heuristieken.
