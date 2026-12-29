@@ -35,7 +35,7 @@ teacher_exclusive: true
 
 In het 'Sociale robot'-project komen meerdere STEM-disciplines geïntegreerd aan bod.
 
-<img width="148" height="375" alt="inkleurmodelSR" src="https://github.com/user-attachments/assets/51ef238d-5dd5-4372-8306-ab2c91e900df" />
+<img width="49" height="125" alt="inkleurmodelSR" src="https://github.com/user-attachments/assets/51ef238d-5dd5-4372-8306-ab2c91e900df" />
 
 **Engineering**<br>
 De leerlingen ontwerpen een oplossing voor een probleem, startend met een brainstormsessie gevisualiseerd in een technische fiche, het ontwerp van het robotlichaam met de nodige sensoren en actuatoren, en het ontwerp van de nodige computerprogramma's om de sensoren en actuatoren aan te sturen. Bij het probleemoplossend denken kunnen de principes van computationeel denken een houvast bieden.<br>
