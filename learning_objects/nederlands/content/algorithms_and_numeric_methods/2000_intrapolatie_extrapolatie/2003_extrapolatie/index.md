@@ -29,7 +29,7 @@ Ik verwijs hierbij graag naar [dit leerpad](https://dwengo.org/learning-path.htm
 <br>
 [Bron](https://xkcd.com/605/) (CC BY-NC 2.5)
 
-De volgende voorbeelden gaan over fenomenen die voldoen aan een fysische wetmatigheid en waarbij andere paramters niet gewijzigd worden. 
+De volgende voorbeelden gaan over fenomenen die voldoen aan een fysische wetmatigheid en waarbij andere parameters niet gewijzigd worden. 
 
 ## Voorbeeld: wet van Ohm
 
@@ -52,4 +52,4 @@ Een onderzoeker meet met een lichtsensor de lichtintensiteit op verschillende af
 Hoe groot is de lichtintensiteit op 1,5 m van de lamp? Schat deze waarde met extrapolatie.<br>
 (Omdat er geen lineair verband is tussen de grootheden, is lineaire extrapolatie hier geen goed idee.  Je zal moeten werken met een machtsfunctie. Intensity = 1.15*distance^-1.686.)
 
-
+## Voorbeeld: afkoelingswet van Newton
