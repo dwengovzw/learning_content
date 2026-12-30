@@ -46,5 +46,7 @@ Een onderzoeker meet met een lichtsensor de lichtintensiteit op verschillende af
 | 0,9 | 1,3297 |
 | 1,0 | 1,0554 |
 
-Hoe groot is de lichtintensiteit op 1,5 m van de lamp? Schat deze waarde met lineaire extrapolatie.
+Hoe groot is de lichtintensiteit op 1,5 m van de lamp? Schat deze waarde met extrapolatie.<br>
+(Omdat er geen lineair verband is tussen de grootheden, is lineaire extrapolatie hier geen goed idee.  Je zal moeten werken met een machtsfunctie. Intensity = 1.15*distance^-1.686.)
+
 
