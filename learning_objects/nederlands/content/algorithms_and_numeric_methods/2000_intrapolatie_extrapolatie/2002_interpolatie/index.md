@@ -25,7 +25,7 @@ teacher_exclusive: false
 In de volgende voorbeelden wordt lineire interpolatie gebeurt om een gezochte waarde te benaderen. 
 
 ## Voorbeeld: het schatten van het waterniveau in een cilinder 
-[Bron](https://k12.libretexts.org/Bookshelves/Mathematics/Algebra/04%3A_Graphs_and_Functions/07%3A_The_Equation_of_a_Line/7.07%3A_Applications_of_Linear_Interpolation_and_Extrapolation)
+Gebaseerd op [bron](https://k12.libretexts.org/Bookshelves/Mathematics/Algebra/04%3A_Graphs_and_Functions/07%3A_The_Equation_of_a_Line/7.07%3A_Applications_of_Linear_Interpolation_and_Extrapolation) (CC BY-NC)
 
 Een cilindrische tank wordt tot een hoogte van 73 centimeter met water gevuld. Het water wordt via een opening in de bodem van de cilinder afgetapt en er worden met tussenpozen van twee seconden metingen verricht. In de onderstaande tabel staat de hoogte van het waterpeil in de tank op verschillende tijdstippen.
 | **Tijd (seconden)** | **Waterniveau (cm)** |
@@ -53,7 +53,7 @@ Schat m.b.v. lineaire interpolatie hoeveel centimeter water er nog in de tank za
 (Antwoord: 19,5 cm)
 
 ## Voorbeeld: het schatten van het equivalentiepunt bij titratie
-[Bron](https://labvakhandel.nl/informatie/kennisbank/wetenswaardigheden/equivalentiepunt/)
+Gebaseerd op [bron](https://labvakhandel.nl/informatie/kennisbank/wetenswaardigheden/equivalentiepunt/)
 
 Het betreft een titratie van 25 ml zuur, 0,11 mol/l getitreerd met natronloog van 0,100 mol/l
 Van een titratiekromme is dit geweten:
@@ -66,5 +66,27 @@ Van een titratiekromme is dit geweten:
 | 25,10 | 6,36 |
 | 25,20 | 6,47 |
 
-Schat het equivalentiepunt.
+Schat het equivalentiepunt. (In het evaluatiepunt is de tweede afgeleide nul.)
 
+## Voorbeeld: vrije val van een stalen kogel
+Gebaseerd op [bron](https://www.3bscientific.com/medialibrary/experiments/en/UE103030_E.pdf)
+Een stalen kogel wordt vanaf verschillende hoogtes losgelaten. Een elektronische timer meet telkens de valtijd.
+
+| Valhoogte (cm) | Valtijd (ms) |
+| :--- | :--- |
+| 0 | 0 |
+| 5 | 104 |
+| 10 | 144 |
+| 15 | 176 |
+| 20 | 204 |
+| 25 | 228 |
+| 30 | 249 |
+| 35 | 270 |
+| 40 | 289 |
+| 45 | 308 |
+| 50 | 324 |
+| 55 | 336 |
+| 60 | 354 |
+| 65 | 369 |
+
+Schat m.b.v. lineaire interpolatie hoe lang de kogel er zou over doen om 43 cm te vallen. 
