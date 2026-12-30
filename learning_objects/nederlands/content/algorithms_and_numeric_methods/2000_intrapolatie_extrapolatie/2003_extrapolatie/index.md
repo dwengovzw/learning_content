@@ -27,4 +27,24 @@ Ik verwijs hierbij graag naar [dit leerpad](https://dwengo.org/learning-path.htm
 
 <img width="461" height="295" alt="extrapolating_xkcd" src="https://github.com/user-attachments/assets/5dfa8e99-e151-483e-a6a0-124082f70b03" />
 <br>
-Bron: https://xkcd.com/605/ (CC BY-NC 2.5)
+[Bron](https://xkcd.com/605/) (CC BY-NC 2.5)
+
+De volgende voorbeelden gaan over fenomenen die voldoen aan een fysische wetmatigheid en waarbij andere paramters niet gewijzigd worden. 
+
+## Voorbeeld: lichtintensiteit
+Gebaseerd op [bron](https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/EEWD/Schools/Solar-Lessons-For-Students/SUN-k12-L25-pvinversesquare-fs-1-v1.pdf)
+
+Een onderzoeker meet met een lichtsensor de lichtintensiteit op verschillende afstanden van een lamp.
+
+| Afstand tot de lamp (m) | Lichtintensiteit (W/m²) |
+| :--- | :--- |
+| 0,4 | 4,5265 |
+| 0,5 | 4,4366 |
+| 0,6 | 2,7715 |
+| 0,7 | 2,2618 |
+| 0,8 | 1,7302 |
+| 0,9 | 1,3297 |
+| 1,0 | 1,0554 |
+
+Hoe groot is de lichtintensiteit op 1,5 m van de lamp? Schat deze waarde met lineaire extrapolatie.
+
