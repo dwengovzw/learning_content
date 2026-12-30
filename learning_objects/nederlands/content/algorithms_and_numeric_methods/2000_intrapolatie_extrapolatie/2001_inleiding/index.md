@@ -21,3 +21,7 @@ teacher_exclusive: false
 # Inleiding
 
 *Dit leerpad is in opbouw!*
+
+Voorbeeld van reallife gebruik van interpolatie: 
+- [om de temperatuur in een land in kaart te brengen](https://cdn.knmi.nl/knmi/pdf/bibliotheek/stageverslagen/stageverslag_Salet.pdf),
+- bij [Pixar](https://youtu.be/mX0NB9IyYpU?si=AtwSKJH7pLOPGOld)
