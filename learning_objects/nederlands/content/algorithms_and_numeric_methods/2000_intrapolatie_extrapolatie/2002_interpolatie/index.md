@@ -119,3 +119,19 @@ De metingen werden volgens het verslag uitgevoerd bij een golflengte van 590 nm 
 
 Welke absorbantie verwacht je na 150 seconden?
 
+## Voorbeeld: lichtintensiteit
+Gebaseerd op [bron](https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/EEWD/Schools/Solar-Lessons-For-Students/SUN-k12-L25-pvinversesquare-fs-1-v1.pdf)
+
+Een onderzoeker meet met een lichtsensor de lichtintensiteit op verschillende afstanden van een lamp.
+
+| Afstand tot de lamp (m) | Lichtintensiteit (W/m²) |
+| :--- | :--- |
+| 0,4 | 4,5265 |
+| 0,5 | 4,4366 |
+| 0,6 | 2,7715 |
+| 0,7 | 2,2618 |
+| 0,8 | 1,7302 |
+| 0,9 | 1,3297 |
+| 1,0 | 1,0554 |
+
+Hoe groot is de lichtintensiteit op 0,77 m van de lamp? Schat deze waarde met lineaire interpolatie.<br>
