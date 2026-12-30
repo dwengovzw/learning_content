@@ -90,3 +90,32 @@ Een stalen kogel wordt vanaf verschillende hoogtes losgelaten. Een elektronische
 | 65 | 369 |
 
 Schat m.b.v. lineaire interpolatie hoe lang de kogel er zou over doen om 43 cm te vallen. 
+
+## Voorbeeld
+Gebaseerd op [bron](https://ecampusontario.pressbooks.pub/app/uploads/sites/3611/2023/10/CHEM-1010-Experiment-3-ReportTemplate-Remote-2022.pdf) 
+
+In dit experiment reageert de paarse kleurstof kristalviolet met natriumhydroxide (NaOH). Tijdens de reactie verdwijnt geleidelijk de paarse kleur.
+Met een spectrofotometer wordt om de 20 seconden de absorbantie gemeten, een maat voor hoeveel licht de oplossing absorbeert.
+De metingen werden volgens het verslag uitgevoerd bij een golflengte van 590 nm en een reactietemperatuur van 19,8 °C.
+
+| Tijd (s) | Absorbantie |
+| :--- | :--- |
+| 0 | 0,415 |
+| 20 | 0,381 |
+| 40 | 0,345 |
+| 60 | 0,313 |
+| 80 | 0,282 |
+| 100 | 0,256 |
+| 120 | 0,232 |
+| 140 | 0,210 |
+| 160 | 0,188 |
+| 180 | 0,171 |
+| 200 | 0,154 |
+| 220 | 0,141 |
+| 240 | 0,126 |
+| 260 | 0,113 |
+| 280 | 0,102 |
+| 300 | 0,092 |
+
+Welke absorbantie verwacht je na 150 seconden?
+
